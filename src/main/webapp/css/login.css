@@ -1,0 +1,164 @@
+/* login.css - Using same green color scheme */
+
+.login-page .form-container {
+    border-top: 5px solid #4CAF50;
+    position: relative;
+    overflow: visible;
+    margin: 60px auto 40px;
+    padding: 30px;
+    background-color: var(--white);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    max-width: 800px;
+}
+
+.login-page .form-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 8px;
+    background: linear-gradient(90deg, #4CAF50, #8BC34A, #CDDC39, #8BC34A, #4CAF50);
+}
+
+.login-page .form-section {
+    border-left: 4px solid #8BC34A;
+    transition: all 0.3s ease;
+    background-color: var(--bg-color);
+    border: 1px solid var(--dark-gray);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.login-page .form-section:hover {
+    border-left-color: #4CAF50;
+    box-shadow: 0 5px 15px rgba(139, 195, 74, 0.2);
+}
+
+.login-page .form-section legend {
+    color: #2E7D32;
+    font-size: 1.1rem;
+    padding: 0 10px;
+    font-weight: 600;
+}
+
+.login-page .form-section legend i {
+    margin-right: 8px;
+    color: #4CAF50;
+}
+
+.login-page .btn {
+    background: linear-gradient(to right, #4CAF50, #8BC34A);
+    border: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1rem;
+}
+
+.login-page .btn:hover {
+    background: linear-gradient(to right, #388E3C, #4CAF50);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(76, 175, 80, 0.3);
+}
+
+.login-page .form-footer a {
+    color: #2E7D32;
+    font-weight: 600;
+}
+
+.login-page .form-footer a:hover {
+    color: #1B5E20;
+    text-decoration: none;
+}
+
+/* Deliverer Login Button - Top Right */
+.deliverer-login-btn-container {
+    position: absolute;
+    top: 0;
+    right: 20px;
+    transform: translateY(-50%);
+    z-index: 1;
+}
+
+.btn-deliverer {
+    background: linear-gradient(to right, #388E3C, #4CAF50);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 4px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.btn-deliverer:hover {
+    background: linear-gradient(to right, #2E7D32, #388E3C);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(76, 175, 80, 0.3);
+    color: white;
+    text-decoration: none;
+}
+
+.btn-deliverer i {
+    font-size: 0.9rem;
+}
+
+/* Leaf decorations */
+.leaf-decoration {
+    position: absolute;
+    color: #8BC34A;
+    opacity: 0.2;
+    z-index: 0;
+}
+
+.leaf-1 {
+    top: 20px;
+    right: 20px;
+    font-size: 3rem;
+    transform: rotate(15deg);
+}
+
+.leaf-2 {
+    bottom: 30px;
+    left: 20px;
+    font-size: 4rem;
+    transform: rotate(-10deg);
+}
+
+.leaf-3 {
+    top: 40%;
+    right: 10%;
+    font-size: 2.5rem;
+    transform: rotate(25deg);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .login-page .form-container {
+        padding: 20px;
+        margin: 20px auto;
+    }
+    
+    .leaf-decoration {
+        display: none;
+    }
+    
+    .deliverer-login-btn-container {
+        position: relative;
+        transform: none;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    
+    .btn-deliverer {
+        width: 100%;
+        justify-content: center;
+    }
+}

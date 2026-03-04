@@ -1,0 +1,226 @@
+/* Form Page Specific Styles */
+.form-page .navbar {
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.form-page .hero {
+    display: none;
+}
+
+.form-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: var(--white);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+.form-container h2 {
+    text-align: center;
+    color: var(--dark-color);
+    margin-bottom: 30px;
+    font-size: 2rem;
+    position: relative;
+}
+
+.form-container h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    background-color: var(--primary-color);
+    margin: 15px auto;
+}
+
+.form-section {
+    border: 1px solid var(--dark-gray);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.form-section legend {
+    padding: 0 10px;
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--dark-gray);
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2);
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.radio-group,
+.checkbox-group {
+    margin-bottom: 15px;
+}
+
+.radio-options,
+.checkbox-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 8px;
+}
+
+.radio-options label,
+.checkbox-options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.radio-options input[type="radio"],
+.checkbox-options input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
+
+
+
+.form-footer {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.form-footer .btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.form-footer a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Driver form specific styles */
+.driver-form .form-section {
+    background-color: var(--bg-color);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .form-container {
+        padding: 20px;
+        margin: 20px auto;
+    }
+    
+    .radio-options,
+    .checkbox-options {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+/* Additional form styles for deliverer registration */
+.driver-form .form-group {
+    margin-bottom: 20px;
+}
+
+.driver-form .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.driver-form .form-group input,
+.driver-form .form-group select,
+.driver-form .form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--dark-gray);
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+.driver-form .form-group input:focus,
+.driver-form .form-group select:focus,
+.driver-form .form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2);
+}
+
+.driver-form .form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.driver-form .radio-group,
+.driver-form .checkbox-group {
+    margin-bottom: 15px;
+}
+
+.driver-form .radio-options,
+.driver-form .checkbox-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 8px;
+}
+
+.driver-form .radio-options label,
+.driver-form .checkbox-options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.driver-form .radio-options input[type="radio"],
+.driver-form .checkbox-options input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
+
+.driver-form .form-footer {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.driver-form .form-footer p {
+    margin-top: 15px;
+}

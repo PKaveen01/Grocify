@@ -1,0 +1,316 @@
+/* DM Dashboard Specific Styles */
+.dm-dashboard-container {
+    border-top: 5px solid var(--primary-color);
+    position: relative;
+    overflow: visible;
+    margin: 60px auto 40px;
+    padding: 30px;
+    background-color: var(--white);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+  
+}
+
+.dm-dashboard-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 8px;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color), #CDDC39, var(--accent-color), var(--primary-color));
+}
+
+.dm-dashboard-container h2 {
+    text-align: center;
+    color: var(--dark-color);
+    margin-bottom: 30px;
+    font-size: 2rem;
+    position: relative;
+}
+
+.dm-dashboard-container h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    background-color: var(--primary-color);
+    margin: 15px auto;
+}
+
+/* Table Styles */
+.dm-table-container {
+    overflow-x: auto;
+    margin: 20px 0;
+    background-color: var(--bg-color);
+    border-radius: 8px;
+    padding: 15px;
+    border-left: 4px solid var(--accent-color);
+    transition: all 0.3s ease;
+}
+
+.dm-table-container:hover {
+    border-left-color: var(--primary-color);
+    box-shadow: 0 5px 15px rgba(139, 195, 74, 0.2);
+}
+
+/* Update the form and dropdown styles in your dm-dashboard.css */
+
+/* Change the form to display inline */
+.dm-action-form {
+    display: inline-flex;  /* Changed from inline-block to inline-flex */
+    align-items: center;   /* Vertically center items */
+    margin: 0 5px;
+    white-space: nowrap;   /* Prevent wrapping */
+}
+
+/* Style the dropdown and button container */
+.status-update-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;  /* Space between dropdown and button */
+}
+
+/* Make the select and button align properly */
+.dm-status-select {
+    padding: 8px 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    height: 38px; /* Match button height */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .status-update-container {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .dm-status-select,
+    .dm-btn-update {
+        width: 100%;
+    }
+}
+
+.dm-deliverer-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.dm-deliverer-table th {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.dm-deliverer-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--dark-gray);
+    vertical-align: middle;
+}
+
+.dm-deliverer-table tr:last-child td {
+    border-bottom: none;
+}
+
+.dm-deliverer-table tr:hover {
+    background-color: rgba(76, 175, 80, 0.05);
+}
+
+/* Button Styles - UPDATED TO MATCH YOUR JSP */
+.dm-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    margin-right: 8px;
+    font-size: 0.9rem;
+}
+
+.dm-btn i {
+    margin-right: 5px;
+}
+
+.dm-btn-update {
+    background: linear-gradient(to right, #4CAF50, #8BC34A);
+    color: white;
+}
+
+.dm-btn-update:hover {
+    background: linear-gradient(to right, #388E3C, #4CAF50);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(76, 175, 80, 0.3);
+}
+
+.dm-btn-remove {
+    background: linear-gradient(to right, #e74c3c, #f39c12);
+    color: white;
+}
+
+.dm-btn-remove:hover {
+    background: linear-gradient(to right, #c0392b, #e74c3c);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(231, 76, 60, 0.3);
+}
+
+.dm-btn-details {
+    background: linear-gradient(to right, #3498db, #2980b9);
+    color: white;
+}
+
+.dm-btn-details:hover {
+    background: linear-gradient(to right, #2980b9, #3498db);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(52, 152, 219, 0.3);
+}
+
+.dm-action-form {
+    display: inline-block;
+    margin: 0 5px;
+}
+
+/* Status Select Dropdown */
+.dm-status-select {
+    padding: 8px 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    margin-right: 10px;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.dm-status-select:focus {
+    outline: none;
+    border-color: #4CAF50;
+    box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2);
+}
+
+/* Action Buttons Container */
+.dm-action-buttons {
+    white-space: nowrap;
+}
+
+/* Empty State Styles */
+.dm-empty-state {
+    text-align: center;
+    padding: 40px;
+    color: var(--light-text);
+    background-color: var(--bg-color);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    border-left: 4px solid var(--accent-color);
+}
+
+.dm-empty-state i {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: var(--dark-gray);
+}
+
+.dm-empty-state p {
+    font-size: 1.1rem;
+}
+
+/* Leaf decorations */
+.leaf-decoration {
+    position: absolute;
+    color: var(--accent-color);
+    opacity: 0.2;
+    z-index: 0;
+}
+
+.leaf-1 {
+    top: 20px;
+    right: 20px;
+    font-size: 3rem;
+    transform: rotate(15deg);
+}
+
+.leaf-2 {
+    bottom: 30px;
+    left: 20px;
+    font-size: 4rem;
+    transform: rotate(-10deg);
+}
+
+.leaf-3 {
+    top: 40%;
+    right: 10%;
+    font-size: 2.5rem;
+    transform: rotate(25deg);
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .dm-dashboard-container {
+        padding: 20px;
+        margin: 20px auto;
+    }
+    
+    .leaf-decoration {
+        display: none;
+    }
+    
+    .dm-deliverer-table {
+        display: block;
+    }
+    
+    .dm-deliverer-table thead {
+        display: none;
+    }
+    
+    .dm-deliverer-table tr {
+        display: block;
+        margin-bottom: 15px;
+        border: 1px solid var(--dark-gray);
+        border-radius: 4px;
+    }
+    
+    .dm-deliverer-table td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+        border-bottom: 1px solid var(--dark-gray);
+    }
+    
+    .dm-deliverer-table td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        margin-right: 15px;
+        flex: 1;
+    }
+    
+    .dm-deliverer-table td:last-child {
+        border-bottom: 0;
+    }
+    
+    .dm-action-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    
+    .dm-btn {
+        width: 100%;
+        margin-right: 0;
+    }
+    
+    .dm-status-select {
+        width: 100%;
+        margin-bottom: 10px;
+        margin-right: 0;
+    }
+}
